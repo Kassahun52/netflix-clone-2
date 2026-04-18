@@ -1,0 +1,14 @@
+
+.header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 20px;
+    background-color: #111;
+    z-index: 100;
+}
+
+.header_logo {
+    width: 80px;
+    object-fit: contain;
+}
